@@ -1,0 +1,5 @@
+langchain_groq==0.1.9
+streamlit==1.37.0
+python-dotenv==1.0.1
+altair==5.4.1  # Adding altair as it's required for Streamlit
+bcrypt
